@@ -1,0 +1,166 @@
+.beli-rating-container {
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 4px 0;
+  box-shadow: 0 2px 8px rgba(247, 147, 30, 0.3);
+  color: white;
+  font-family: 'Google Sans', Arial, sans-serif;
+  display: inline-block;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  animation: slideIn 0.3s ease-out;
+}
+
+.beli-rating-container.error {
+  background: linear-gradient(135deg, #666 0%, #888 100%);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.beli-rating-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2px;
+  gap: 6px;
+}
+
+.beli-icon {
+  width: 16px;
+  height: 16px;
+  filter: brightness(0) invert(1);
+}
+
+.beli-brand {
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.beli-rating-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.beli-score {
+  font-size: 16px;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.beli-stars {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.star {
+  font-size: 12px;
+  line-height: 1;
+}
+
+.star.full {
+  color: #ffd700;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.star.half {
+  background: linear-gradient(90deg, #ffd700 50%, rgba(255, 255, 255, 0.3) 50%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: none;
+}
+
+.star.empty {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.beli-reviews {
+  font-size: 10px;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+.beli-error {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 12px;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .beli-rating-container {
+    padding: 6px 10px;
+  }
+  
+  .beli-score {
+    font-size: 14px;
+  }
+  
+  .star {
+    font-size: 10px;
+  }
+  
+  .beli-rating-content {
+    gap: 6px;
+  }
+}
+
+.beli-rating-container:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 12px rgba(247, 147, 30, 0.4);
+  transition: all 0.2s ease-out;
+}
+
+.beli-loading {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.beli-spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.beli-retry-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.beli-retry-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-1px);
+}
