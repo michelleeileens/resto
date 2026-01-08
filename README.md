@@ -1,4 +1,4 @@
-# Beli Rating Chrome Extension
+# Resto - Restaurant Rating Chrome Extension
 
 A Chrome extension that displays Beli restaurant ratings when you click on restaurants in Google Maps.
 
